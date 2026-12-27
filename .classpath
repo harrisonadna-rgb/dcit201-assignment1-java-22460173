@@ -2,8 +2,8 @@
 <classpath>
     <classpathentry kind="src" path="q1-encapsulation"/>
     <classpathentry kind="src" path="q2-inheritance"/>
-    <classpathentry kind="src" path="q2-inheritance/q3-polymorphism"/>
-    <classpathentry kind="src" path="q2-inheritance/q3-polymorphism/q4-abstraction"/>
+    <classpathentry kind="src" path="q3-polymorphism"/>
+    <classpathentry kind="src" path="q4-abstraction"/>
     <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
     <classpathentry kind="output" path="bin"/>
 </classpath>
