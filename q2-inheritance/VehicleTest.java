@@ -1,0 +1,26 @@
+    // Name: Addae Harrison Nartey
+// Student ID: 22460173
+// Question 2: Inheritance (VehicleTest)
+
+import java.util.Locale;
+
+public class VehicleTest {
+    public static void main(String[] args) {
+        Vehicle[] vehicles = {
+            new Trotro("GR-1234-24", 15, 2.00, "Circle-Madina"),
+            new Taxi("GN-5678-23", 15.00, true),
+            new IntercityBus("AS-9012-24", 50, 40.00, "OA Travel"),
+            new VipBus("GT-3456-24", 40, 60.00, "STC", true)
+        };
+
+        double km = 20;
+        for (Vehicle v : vehicles) {
+            System.out.println("[" + v.getClass().getSimpleName() + "]");
+            System.out.println(v.getDetails());
+            System.out.printf(Locale.US, "Fare for %.0f km: GHS %.2f%n", km, v.calculateFare(km));
+            System.out.println();
+        }
+    }
+}
+
+
