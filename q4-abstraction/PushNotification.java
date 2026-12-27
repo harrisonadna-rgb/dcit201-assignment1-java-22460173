@@ -2,7 +2,7 @@
 // Student ID: 22460173
 // Question 4: Abstraction (PushNotification)
 
-public class PushNotification extends Notification implements Schedulable {
+public class PushNotification extends Notification {
 
     public PushNotification(String recipient, String message) {
         super(recipient, message);
@@ -16,16 +16,11 @@ public class PushNotification extends Notification implements Schedulable {
     @Override
     public boolean isValidRecipient() {
         String r = getRecipient();
-        return r != null && r.startsWith("tok_") && r.length() >= 10;
+        return r != null && r.startsWith("tok_") && r.length() >= 12;
     }
 
     @Override
     public double getCost() {
-        return 0.02;
-    }
-
-    @Override
-    public String schedule(String dateTime) {
-        return "Push to " + getRecipient() + " scheduled for " + dateTime;
+        return 0.0;
     }
 }
